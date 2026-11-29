@@ -4,6 +4,7 @@ cli-proxy-api
 
 # Configuration
 config.yaml
+config.yaml.*.bak
 .env
 
 # Generated content
